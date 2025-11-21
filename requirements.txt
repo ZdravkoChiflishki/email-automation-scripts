@@ -1,0 +1,5 @@
+msal
+requests
+rich
+html2text
+python-dotenv
